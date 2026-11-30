@@ -2,21 +2,25 @@
 
 I'm Dillon, a second-year student at UVA majoring in Computer Science
 
-Data Analytics & Automation | ESG Real Estate Lab / ModeScore
+* Data Analytics & Automation | ESG Real Estate Lab / ModeScore
 
-Developer | Roblox
+* Developer | Roblox
 
-Webmaster | TSA @ UVA
+* Webmaster | TSA @ UVA
 
-
-
-Portfolio: dillonkao.me
 
 
 Fun facts:
 * I love playing the piano.
 * My record at AYCE sushi is 130 pieces
 * I'm a Roblox Developer
+
+
+
+
+Portfolio: dillonkao.me
+
+
 
 
 <!--
