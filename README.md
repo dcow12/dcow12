@@ -3,7 +3,9 @@
 I'm Dillon, a second-year student at UVA majoring in Computer Science
 
 Data Analytics & Automation | ESG Real Estate Lab / ModeScore
+
 Developer | Roblox
+
 Webmaster | TSA @ UVA
 
 
