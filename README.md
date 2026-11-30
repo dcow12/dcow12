@@ -2,12 +2,14 @@
 
 I'm Dillon, a second-year student at UVA majoring in Computer Science
 
-I enjoy building projects that include software and hardware and expanding them through programming and engineering. 
-I'm particularly interested in software development, artificial intelligence and embedded systems.
+Data Analytics & Automation | ESG Real Estate Lab / ModeScore
+Developer | Roblox
+Webmaster | TSA @ UVA
 
-I'm always looking to learn new skills, work on interesting projects, and collaborate with others.
 
-Feel free to reach out through any of my socials!
+
+Portfolio: dillonkao.me
+
 
 Fun facts:
 * I love playing the piano.
